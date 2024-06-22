@@ -1,0 +1,18 @@
+# brew
+eval $(/opt/homebrew/bin/brew shellenv)
+
+# dev
+export JAVA_HOME=$(/usr/libexec/java_home -v 17)
+export GOPATH=$HOME/Developer/go
+
+# editor
+export EDITOR=nvim
+
+# path
+export PATH=$HOMEBREW_PREFIX/opt/openssl/bin:$PATH
+export PATH=$HOMEBREW_PREFIX/opt/node@18/bin:$PATH
+export PATH=$HOMEBREW_PREFIX/opt/python@3.12/libexec/bin:$PATH
+export PATH=$HOMEBREW_PREFIX/opt/go@1.20/bin:$PATH
+
+# proxy
+[ -f $HOME/.proxy ] && source $HOME/.proxy
