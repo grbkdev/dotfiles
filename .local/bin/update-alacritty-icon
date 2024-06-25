@@ -1,0 +1,41 @@
+#!/usr/bin/env bash
+
+icon_path="/Applications/Alacritty.app/Contents/Resources/alacritty.icns"
+if [ ! -f "$icon_path" ]; then
+  echo "Unable to find existing icon. Make sure Alacritty is installed."
+  exit 1
+fi
+
+echo "Creating temporary directory..."
+tmp_dir=$(mktemp -d)
+
+echo "Downloading icons..."
+git clone https://github.com/dfl0/mac-icons.git "$tmp_dir"
+
+echo "Creating iconset..."
+image_path=$tmp_dir/alacritty/icons/smooth/alacritty_smooth_1024.png
+iconset_path=$tmp_dir/alacritty.iconset
+mkdir "$iconset_path"
+sips -z 16 16 "$image_path" --out "${iconset_path}/icon_16x16.png" > /dev/null
+sips -z 32 32 "$image_path" --out "${iconset_path}/icon_16x16@2x.png" > /dev/null
+sips -z 32 32 "$image_path" --out "${iconset_path}/icon_32x32.png" > /dev/null
+sips -z 64 64 "$image_path" --out "${iconset_path}/icon_32x32@2x.png" > /dev/null
+sips -z 128 128 "$image_path" --out "${iconset_path}/icon_128x128.png" > /dev/null
+sips -z 256 256 "$image_path" --out "${iconset_path}/icon_128x128@2x.png" > /dev/null
+sips -z 256 256 "$image_path" --out "${iconset_path}/icon_256x256.png" > /dev/null
+sips -z 512 512 "$image_path" --out "${iconset_path}/icon_256x256@2x.png" > /dev/null
+sips -z 512 512 "$image_path" --out "${iconset_path}/icon_512x512.png" > /dev/null
+cp "$image_path" "$iconset_path/icon_512x512@2x.png"
+
+echo "Converting to alacritty.icns..."
+iconutil -c icns "$iconset_path"
+
+echo "Replacing Alacritty icon..."
+output_icns=$tmp_dir/alacritty.icns
+mv "$output_icns" "$icon_path"
+touch /Applications/Alacritty.app
+
+echo "Cleanup..."
+rm -rf "$tmp_dir"
+echo "Done."
+
