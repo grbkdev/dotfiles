@@ -14,11 +14,8 @@ alias serve='python3 -m http.server'
 alias vi='nvim'
 alias vim='nvim'
 alias json='python -m json.tool'
-alias safari='open -a Safari'
-alias chrome='open -a "Google Chrome"'
-alias firefox='open -a Firefox'
 alias awslocal='aws --endpoint-url http://localhost:8000'
 alias idea='/Applications/IntelliJ\ IDEA.app/Contents/MacOS/idea'
 alias eza="eza --icons=always"
 alias dotfiles='git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
-
+alias npm='pnpm'
