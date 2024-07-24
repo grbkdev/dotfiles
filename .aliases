@@ -19,3 +19,6 @@ alias idea='/Applications/IntelliJ\ IDEA.app/Contents/MacOS/idea'
 alias eza="eza --icons=always"
 alias dotfiles='git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
 alias npm='pnpm'
+alias cleanup="find . -type f -name '*.DS_Store' -ls -delete"
+alias hide="chflags hidden $0"
+alias unhide="chflags nohidden $0"
