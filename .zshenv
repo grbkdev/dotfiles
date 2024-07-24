@@ -16,7 +16,7 @@ export PATH=$HOMEBREW_PREFIX/opt/go@1.20/bin:$PATH
 export PATH=$HOME/.local/bin:$PATH
 
 # cargo
-source "$HOME/.cargo/env"
+[ -f $HOME/.cargo ] && source $HOME/.cargo/env
 
 # proxy
 [ -f $HOME/.proxy ] && source $HOME/.proxy
