@@ -1,7 +1,7 @@
 # .aliases
 
+# basic
 alias d='cd $HOME/Developer'
-alias k='kubectl'
 alias mv='mv -v'
 alias rm='rm -i -v'
 alias cp='cp -v'
@@ -9,16 +9,19 @@ alias ls='ls -hGF'
 alias ll='ls -lhGF'
 alias la='ls -lahGF'
 alias lsd='ls -l | grep "^d"'
-alias wget='curl -O'
-alias serve='python3 -m http.server'
 alias vi='nvim'
 alias vim='nvim'
-alias json='python -m json.tool'
+
+# utils
+alias dotfiles='git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
+alias cleanup='find . -type f -name "*.DS_Store" -ls -delete'
+alias hide='chflags hidden'
+alias unhide='chflags nohidden'
+alias wget='curl -O'
+alias serve='python3 -m http.server'
+alias json='python3 -m json.tool'
+
+# dev
 alias awslocal='aws --endpoint-url http://localhost:8000'
 alias idea='/Applications/IntelliJ\ IDEA.app/Contents/MacOS/idea'
-alias eza="eza --icons=always"
-alias dotfiles='git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
 alias npm='pnpm'
-alias cleanup="find . -type f -name '*.DS_Store' -ls -delete"
-alias hide="chflags hidden"
-alias unhide="chflags nohidden"
