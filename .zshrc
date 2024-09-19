@@ -30,9 +30,9 @@ setopt hist_verify
 # bindings
 bindkey "^[[A" history-search-backward
 bindkey "^[[B" history-search-forward
-bindkey '^[^?' backward-kill-word
-bindkey "^[[1;3C" forward-word
-bindkey "^[[1;3D" backward-word
+bindkey '^[^?' vi-backward-kill-word
+bindkey "^[f" vi-forward-word
+bindkey "^[b" vi-backward-word
 
 # zoxide
 eval "$(zoxide init zsh)"
