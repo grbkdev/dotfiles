@@ -3,7 +3,7 @@ return {
   lazy = false,
   priority = 1000,
   config = function()
-    vim.opt.termguicolors = true
+    vim.opt.termguicolors = false
     vim.cmd.colorscheme 'dracula'
   end,
 }
