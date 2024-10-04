@@ -1,3 +1,6 @@
+# brew
+eval $(/opt/homebrew/bin/brew shellenv)
+
 # p10k
 if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]; then
   source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
@@ -37,6 +40,32 @@ bindkey "^[b" vi-backward-word
 # zoxide
 eval "$(zoxide init zsh)"
 
+# path
+export PATH=$HOMEBREW_PREFIX/opt/openssl/bin:$PATH
+export PATH=$HOMEBREW_PREFIX/opt/node@20/bin:$PATH
+export PATH=$HOMEBREW_PREFIX/opt/python@3.12/bin:$PATH
+export PATH=$HOMEBREW_PREFIX/opt/python@3.12/libexec/bin:$PATH
+export PATH=$HOMEBREW_PREFIX/opt/go@1.23/bin:$PATH
+export PATH=$HOME/Library/Python/3.12/bin:$PATH
+export PATH=$HOME/.go/bin:$PATH
+export PATH=$HOME/.local/bin:$PATH
+
+# dev
+export JAVA_HOME=$(/usr/libexec/java_home -v 21)
+[ -d $HOME/.cargo ] && source $HOME/.cargo/env
+export GOPATH=$HOME/.go
+export AWS_EC2_METADATA_DISABLED=true
+export TERRAFORM_BINARY_NAME=tofu
+
+# editor
+export EDITOR=nvim
+
 # aliases
 [ -f $HOME/.aliases ] && source $HOME/.aliases
 
+# proxy
+[ -f $HOME/.proxy ] && source $HOME/.proxy
+
+# tf
+autoload -U +X bashcompinit && bashcompinit
+complete -o nospace -C /opt/homebrew/bin/tofu tofu
