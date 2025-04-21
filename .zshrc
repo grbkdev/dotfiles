@@ -42,11 +42,10 @@ eval "$(zoxide init zsh)"
 
 # path
 export PATH=$HOMEBREW_PREFIX/opt/openssl/bin:$PATH
-export PATH=$HOMEBREW_PREFIX/opt/node@20/bin:$PATH
-export PATH=$HOMEBREW_PREFIX/opt/python@3.12/bin:$PATH
-export PATH=$HOMEBREW_PREFIX/opt/python@3.12/libexec/bin:$PATH
-export PATH=$HOMEBREW_PREFIX/opt/go@1.23/bin:$PATH
-export PATH=$HOME/Library/Python/3.12/bin:$PATH
+export PATH=$HOMEBREW_PREFIX/opt/node@22/bin:$PATH
+export PATH=$HOMEBREW_PREFIX/opt/go@1.24/bin:$PATH
+export PATH=$HOMEBREW_PREFIX/opt/python@3.13/bin:$PATH
+export PATH=$HOMEBREW_PREFIX/opt/python@3.13/libexec/bin:$PATH
 export PATH=$HOME/.go/bin:$PATH
 export PATH=$HOME/.local/bin:$PATH
 
@@ -69,3 +68,4 @@ export EDITOR=nvim
 # tf
 autoload -U +X bashcompinit && bashcompinit
 complete -o nospace -C /opt/homebrew/bin/tofu tofu
+

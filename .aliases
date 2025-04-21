@@ -9,6 +9,7 @@ alias ls='ls -hGF'
 alias ll='ls -lhGF'
 alias la='ls -lahGF'
 alias lsd='ls -l | grep "^d"'
+alias n='nvim'
 alias vi='nvim'
 alias vim='nvim'
 
@@ -22,9 +23,7 @@ alias serve='python3 -m http.server'
 alias json='python3 -m json.tool'
 
 # dev
-alias awslocal='aws --endpoint-url http://localhost:8000'
 alias idea='/Applications/IntelliJ\ IDEA.app/Contents/MacOS/idea'
 alias npm='pnpm'
 alias k='kubectl'
-alias terraform='tofu'
 alias tf='tofu'
