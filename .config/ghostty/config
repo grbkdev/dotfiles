@@ -9,5 +9,5 @@
 cursor-color = dark gray
 shell-integration-features = no-cursor
 theme = dracula
-window-height = 40
-window-width = 140
+window-height = 50
+window-width = 160

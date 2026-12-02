@@ -42,15 +42,16 @@ eval "$(zoxide init zsh)"
 
 # path
 export PATH=$HOMEBREW_PREFIX/opt/openssl/bin:$PATH
-export PATH=$HOMEBREW_PREFIX/opt/node@22/bin:$PATH
-export PATH=$HOMEBREW_PREFIX/opt/go@1.24/bin:$PATH
-export PATH=$HOMEBREW_PREFIX/opt/python@3.13/bin:$PATH
-export PATH=$HOMEBREW_PREFIX/opt/python@3.13/libexec/bin:$PATH
+export PATH=$HOMEBREW_PREFIX/opt/node@26/bin:$PATH
+export PATH=$HOMEBREW_PREFIX/opt/python@3.15/bin:$PATH
+export PATH=$HOMEBREW_PREFIX/opt/python@3.15/libexec/bin:$PATH
+export PATH=$HOMEBREW_PREFIX/opt/postgresql@17/bin:$PATH
+export PATH=$HOMEBREW_PREFIX/opt/openjdk@25/bin:$PATH
 export PATH=$HOME/.go/bin:$PATH
 export PATH=$HOME/.local/bin:$PATH
 
 # dev
-export JAVA_HOME=$(/usr/libexec/java_home -v 21)
+export JAVA_HOME=$(/usr/libexec/java_home -v 25)
 [ -d $HOME/.cargo ] && source $HOME/.cargo/env
 export GOPATH=$HOME/.go
 export AWS_EC2_METADATA_DISABLED=true
@@ -68,4 +69,3 @@ export EDITOR=nvim
 # tf
 autoload -U +X bashcompinit && bashcompinit
 complete -o nospace -C /opt/homebrew/bin/tofu tofu
-

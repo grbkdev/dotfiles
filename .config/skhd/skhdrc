@@ -1,0 +1,7 @@
+lalt - f : open -a "Firefox"
+lalt - c : open -a "Google Chrome"
+lalt - s : open -a "Safari"
+lalt - t : open -a "Ghostty"
+lalt - i : open -a "IntelliJ IDEA"
+lalt - v : open -a "Visual Studio Code"
+

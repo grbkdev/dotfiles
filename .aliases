@@ -10,8 +10,6 @@ alias ll='ls -lhGF'
 alias la='ls -lahGF'
 alias lsd='ls -l | grep "^d"'
 alias n='nvim'
-alias vi='nvim'
-alias vim='nvim'
 
 # utils
 alias dotfiles='git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
