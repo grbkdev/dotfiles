@@ -6,7 +6,7 @@ export TERRAFORM_BINARY_NAME=tofu
 
 # tf
 autoload -U +X bashcompinit && bashcompinit
-complete -o nospace -C /opt/homebrew/bin/tofu tofu
+complete -o nospace -C $HOMEBREW_PREFIX/bin/tofu tofu
 
 # pyenv
 export PYENV_ROOT="$HOME/.pyenv"

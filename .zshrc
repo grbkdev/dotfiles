@@ -6,10 +6,6 @@ if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]
   source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
 fi
 
-# zsh plugins
-source $HOMEBREW_PREFIX/share/zsh-autosuggestions/zsh-autosuggestions.zsh
-source $HOMEBREW_PREFIX/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
-
 # zsh completions
 FPATH="$HOMEBREW_PREFIX/share/zsh/site-functions:${FPATH}"
 autoload -Uz compinit
@@ -31,8 +27,6 @@ export EDITOR=nvim
 # path
 export PATH=$HOMEBREW_PREFIX/opt/openssl/bin:$PATH
 export PATH=$HOMEBREW_PREFIX/opt/node@26/bin:$PATH
-export PATH=$HOMEBREW_PREFIX/opt/python@3.15/bin:$PATH
-export PATH=$HOMEBREW_PREFIX/opt/python@3.15/libexec/bin:$PATH
 export PATH=$HOME/.local/bin:$PATH
 
 # aliases
@@ -43,4 +37,8 @@ export PATH=$HOME/.local/bin:$PATH
 [ -f $HOME/.bindings.zsh ] && source $HOME/.bindings.zsh
 [ -f $HOME/.dev.zsh ] && source $HOME/.dev.zsh
 [ -f $HOME/.fmr.zsh ] && source $HOME/.fmr.zsh
+
+# zsh plugins
+source $HOMEBREW_PREFIX/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+source $HOMEBREW_PREFIX/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
